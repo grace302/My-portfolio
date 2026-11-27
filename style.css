@@ -1,0 +1,406 @@
+
+/* General styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #333;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #4b0082;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Sections */
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* Home section */
+#home {
+    background-color: #e6d5ff;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    color: #4b0082;
+    font-size: 36px;
+}
+
+/* Services */
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #4b0082;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #800080;
+}
+
+/* Footer */
+footer {
+    background-color: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive design for mobile phones */
+@media screen and (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .services {
+        flex-direction: column;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+}
+
+/* Contact Form Styling */
+
+#contact {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f4efff;
+}
+
+#contact h2 {
+    color: purple;
+    margin-bottom: 20px;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#contact label {
+    text-align: left;
+    font-weight: bold;
+}
+
+#contact input,
+#contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#contact textarea {
+    min-height: 120px;
+}
+
+#contact button {
+    background-color: purple;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #5b2385;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Navigation */
+nav {
+    background-color: #4b237a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e2c7ff;
+}
+
+/* Headings */
+h1, h2 {
+    color: #4b237a;
+}
+
+/* Buttons */
+button {
+    background-color: #35a077;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1a228d;
+    transform: scale(1.05);
+}
+
+/* Service cards */
+.service-card {
+    background-color: #f5efff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background-color: #351653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#about {
+    background-color: #ffffff;
+    padding: 70px 20px;
+}
+
+#about h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.about-content h3 {
+    color: #6a35a0;
+    font-size: 23px;
+}
+
+.about-content p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.about-content .btn {
+    margin-top: 15px;
+}
+
+/* Home Section */
+#home {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    font-size: 25px;
+    color: #49316b;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.home-btn {
+    display: inline-block;
+    background-color: #49316b;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.home-btn:hover {
+    background-color: #302047;
+}
+
+/* Services Section */
+#services {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+#services h2 {
+    font-size: 32px;
+    color: #49316b;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: #f4f0fa;
+    padding: 30px 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.service-box h3 {
+    color: #49316b;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+#portfolio {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.portfolio-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.portfolio-card {
+    background: white;
+    padding: 15px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
